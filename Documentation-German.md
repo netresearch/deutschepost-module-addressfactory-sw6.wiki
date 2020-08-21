@@ -80,7 +80,7 @@ Die möglichen Einträge sind:
 Die *ADDRESSFACTORY DIRECT* Infobox ist die zentrale Schaltstelle für die Funktionen des *Addressfactory*-Moduls für einzelne Bestellungen. Um die Infobox zu finden, navigieren Sie zur Bestellungs-Detailseite.
 
 ```
-Bestellungen → Übersicht -> Anzeigen
+Bestellungen → Übersicht → Anzeigen
 ```
 
 Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox. Falls bereits eine *ADDRESSFACTORY* Analyse durchgeführt wurde, werden hier die Ergebnisse angezeigt.
@@ -122,7 +122,7 @@ Es wird empfohlen, den Zustellbarkeits-Status im Auge zu behalten, um eine Anhä
 Um die Versand-Adresse einer einzelnen Bestellung zu analysieren, navigieren Sie zur Bestellungs-Detailseite.
 
 ```
-Bestellungen → Übersicht -> Anzeigen
+Bestellungen → Übersicht → Anzeigen
 ```
 
 Dort finden Sie unter der Versand-Adresse die *ADDRESSFACTORY DIRECT* Infobox.
