@@ -53,7 +53,7 @@ Im diesem Konfigurationsbereich können folgende Einstellungen vorgenommen werde
 
 ### Automatische Analyse
 
-- *Neue Bestellungen*: Entscheiden Sie, ob die die Analyse nur manuell, automatisch via Cron oder automatisch bei Bestellungsabschluss durchgeführt werden soll.
+- *Neue Bestellungen*: Entscheiden Sie, ob die Analyse nur manuell, automatisch via Cron oder automatisch bei Bestellungsabschluss durchgeführt werden soll.
 
 > Nutzen Sie die Option "Analyse bei Bestellungsabschluss" nur, falls im Zusammenhang mit "Analyse via Cron" Probleme auftreten. Wenden Sie sich zuvor an unseren [Support](#technischer_support).
 
@@ -75,7 +75,7 @@ Die möglichen Einträge sind:
 - Adresse korrigiert
 - Analyse fehlgeschlagen
 
-### Die *ADDRESSFACTORY DIRECT* Infobox
+### Die ADDRESSFACTORY DIRECT Infobox
 
 Die *ADDRESSFACTORY DIRECT* Infobox ist die zentrale Schaltstelle für die Funktionen des *Addressfactory*-Moduls für einzelne Bestellungen. Um die Infobox zu finden, navigieren Sie zur Bestellungs-Detailseite.
 
@@ -98,10 +98,7 @@ Darunter sehen Sie, falls verfügbar, eine Liste von für die Zustellbarkeit rel
 
 Falls verfügbar, wird darunter eine Vorschau der durch *ADDRESSFACTORY* korrigierten Versandadresse angezeigt. Änderungen zur Ursprungsadresse werden farbig hervorgehoben. Falls Sie diese korrigierte Adresse in die Shopware-Bestellung übernehmen möchten, wählen Sie die Schaltfläche "Automatisch korrigieren".
 
-Außerdem stehen Ihnen in der Infobox weitere Aktionen zur Verfügung. Hier können Sie
-
-- die Versandadresse manuell bearbeiten, oder
-- die Bestellung stornieren
+Außerdem stehen Ihnen in der Infobox weitere Aktionen zur Verfügung. Hier können Sie die Bestellung stornieren.
 
 ### Automatische Analyse
 
@@ -138,7 +135,7 @@ Daraufhin wird in der Infobox das Ergebnis der *ADDRESSFACTORY*-Analyse angezeig
 - die Versandadresse manuell bearbeiten, oder
 - die Bestellung zu stornieren
 
-Sie können einzelne Bestellungen auch über eine Bestellübersicht-Schnellaktion analysieren.
+Sie können einzelne Bestellungen auch über die Schnellaktion in der Bestellübersicht analysieren.
 
 ## Datenschutz
 
