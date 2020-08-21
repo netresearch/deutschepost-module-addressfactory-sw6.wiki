@@ -75,12 +75,12 @@ The possible entries are:
 - Address corrected
 - Analysis failed
 
-### The *ADDRESSFACTORY DIRECT* info box
+### The ADDRESSFACTORY DIRECT info box
 
 The *ADDRESSFACTORY DIRECT* info box is the central point for the functions of the *Addressfactory* module for individual orders. Navigate to the order details page to find the info box. 
 
 ```
-Sales → Orders → View
+Orders → Overview → Actions → View
 ```
 
 You will find the *ADDRESSFACTORY DIRECT* info box below the shipping address. If an *ADDRESSFACTORY* analysis has already been performed, the results are displayed here. 
@@ -107,7 +107,7 @@ The address analysis is automatically performed on order placement. If you have 
 - the address is automatically corrected if possible,
 - the order is cancelled if undeliverable.
 
-If you have not activated automatic correction or cancelling, you can do this [manually](#manual_address analysis).
+If you have not activated automatic correction or cancelling, you can do this [manually](#manual_address_analysis).
 
 #### Analysis via Cron
 
@@ -121,7 +121,7 @@ It is recommended to keep an eye on the Deliverability Status to avoid an accumu
 Navigate to the order details page to analyze the shipping address of an individual order.
 
 ```
-Sales → Orders → View
+Orders → Overview → Actions → View
 ```
 
 You will find the *ADDRESSFACTORY DIRECT* info box below the shipping address.
@@ -130,10 +130,8 @@ Click the *Perform Address Check* button to perform the analysis.
 
 The result of the *ADDRESSFACTORY* analysis is then displayed in the info box. You now have these options:
 
-- transfer a possible suggestion from *ADDRESSFACTORY* into your Shopware system,
-- manually edit the shipping address,
-- cancel the order, or
-- "unhold" the order.
+- transfer a possible suggestion from *ADDRESSFACTORY* into your Shopware system, or
+- cancel the order.
 
 You can also use the Orders Overview quick action to to analyze an order.
 
