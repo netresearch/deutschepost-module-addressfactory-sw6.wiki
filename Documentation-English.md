@@ -2,7 +2,7 @@
 
 The *ADDRESSFACTORY* system of Deutsche Post Direkt allows you to have your address data corrected, enriched and cleansed of duplicates by Deutsche Post Direkt. 
 
-The module *Addressfactory* for Shopware 6 allows you to automatically analyze and correct shipping addresses in your shop system using the service of Deutsche Post Direkt.
+The module *ADDRESSFACTORY* for Shopware 6 allows you to automatically analyze and correct shipping addresses in your shop system using the service of Deutsche Post Direkt.
 
 ## Table of contents
 
@@ -89,10 +89,10 @@ This includes the following elements:
 
 First you will see a summary of the likelihood of delivery in the form of a deliverability-*score*. These are the possible *scores* and their meaning:
 
-- *Deliverable*: The address is deliverable, the recipient is known to *ADDRESSFACTORY*
+Address deliverable*: The address is deliverable, the recipient is known to *ADDRESSFACTORY*
 - *Possibly deliverable*: The address is technically correct, but the recipient is not known to *ADDRESSFACTORY*
-- *Undeliverable*: The address is not correct or does not exist
-- *Correction recommended*: *ADDRESSFACTORY* has made significant changes at this address
+- *Address undeliverable*: The address is not valid / does not exist or the person is not devilerable at this address
+- *Correction recommended*: *ADDRESSFACTORY* has made significant changes at this addresss
 
 Below this, you will see a list of information relevant to deliverability, if available. This data is compiled from the status keys of the *ADDRESSFACTORY* analysis. If you want to see the underlying key, hold your mouse cursor over an entry for a moment.
 
@@ -112,8 +112,7 @@ If you have not activated automatic correction or cancelling, you can do this [m
 #### Analysis via Cron
 
 You can have the shipping addresses of all new incoming orders automatically analyzed and updated every 5 minutes according to the [configuration](#addressfactory_direct_settings).
-
-It is recommended to keep an eye on the Deliverability Status to avoid an accumulation of failed analyses.
+It is recommended to keep an eye on the Shipping Address Check Status to avoid an accumulation of failed analyses.
 
 ### Manual address analysis
 
@@ -137,13 +136,11 @@ You can also use the Orders Overview quick action to to analyze an order.
 
 ## Data Protection / GDPR
 
-The module transmits personal customer data to the Deutsche Post Direkt *ADDRESSFACTORY DIRECT* web service to perform the address analysis. 
+The module transmits personal customer data to the Deutsche Post Direkt *ADDRESSFACTORY DIRECT* web service to perform the address analysis.
 
 The transmitted data is the shipping address including first name, last name, street, house number, postal code and city.
 
-According to the GDPR, the merchant needs the agreement from the customer to pass this data on to Deutsche Post Direkt, e.g. via the shop's privacy policy or terms and conditions.
-
-You can view the privacy policy of Deutsche Post Direkt [here] (https://www.deutschepost.de/en/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html).
+Deutsche Post Direkt provides the services of the ADDRESSFACTORY product family as a processor in accordance with Art. 28 GDPR. For this purpose, Deutsche Post Direkt will conclude a separate Agreement on Commissioned Data Processing pursuant to Article 28 GDPR.
 
 ## Troubleshooting
 
