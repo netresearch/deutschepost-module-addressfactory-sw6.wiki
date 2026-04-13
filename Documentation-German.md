@@ -106,7 +106,7 @@ Außerdem stehen Ihnen in der Infobox weitere Aktionen zur Verfügung. Hier kön
 
 Die Validierung der Versandadresse wird automatisch nach Bestellabschluß durchgeführt. Haben Sie alle Optionen in der [Konfiguration](#addressfactory_direct_einstellungen) aktiviert, wird: 
 
-- die Adresse automatisch korrigiert sofern möglich, oder
+- die Adresse automatisch korrigiert sofern möglich (In diesem Falle wird der Benutzer auf der "Danke-Seite" nach Bestellabschluss mit Statusmeldung über die Adressanpassung informiert.), oder
 - die Bestellung bei Unzustellbarkeit storniert.
 
 Haben Sie keine automatische Korrektur oder Stornierung aktiviert, können Sie dies [manuell](#manuelle_adressen-analyse) vornehmen.
