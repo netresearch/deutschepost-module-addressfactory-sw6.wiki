@@ -104,7 +104,7 @@ The info box also contains further actions. Here you can quickly cancel the orde
 
 The address analysis is automatically performed on order placement. If you have activated all options in the [Configuration](#addressfactory_direct_settings):
 
-- the address is automatically corrected if possible,
+- the address is automatically corrected if possible, (Note: A flash message on the success page will inform the customer that the address has been amended.)
 - the order is cancelled if undeliverable.
 
 If you have not activated automatic correction or cancelling, you can do this [manually](#manual_address_analysis).
