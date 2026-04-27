@@ -1,15 +1,74 @@
+<span class="toc-anchor anchor-level-1" id="deutsche-post-direkt-%2Aaddressfactory%2A-for-shopware-6%0D"></span>
 # Deutsche Post Direkt *ADDRESSFACTORY* for Shopware 6
 
 The *ADDRESSFACTORY* system of Deutsche Post Direkt allows you to have your address data corrected, enriched and cleansed of duplicates by Deutsche Post Direkt. 
 
 The module *ADDRESSFACTORY* for Shopware 6 allows you to automatically analyze and correct shipping addresses in your shop system using the service of Deutsche Post Direkt.
 
+<span class="toc-anchor anchor-level-2" id="table-of-contents%0D"></span>
 ## Table of contents
 
-[[_TOC_]]
+<div class="toc">
+<ul>
+<li>
+<a href="#table-of-contents%0D">Table of contents</a>
+</li>
+<li>
+<a href="#hints-for-using-the-module%0D">Hints for using the Module</a>
+<ul>
+<li>
+<a href="#login-credentials%0D">Login credentials</a>
+</li>
+<li>
+<a href="#installation%0D">Installation</a>
+</li>
+<li>
+<a href="#uninstallation%0D">Uninstallation</a>
+</ul>
+</li>
+<li>
+<a href="#configuration%0D">Configuration</a>
+<ul>
+<li>
+<a href="#addressfactory-credentials%0D">ADDRESSFACTORY Credentials</a>
+</li>
+<li>
+<a href="#automatic-analysis-settings%0D">Automatic Analysis Settings</a>
+</ul>
+</li>
+<li>
+<a href="#module-usage%0D">Module usage</a>
+<ul>
+<li>
+<a href="#the-addressfactory-direct-info-box%0D">The ADDRESSFACTORY DIRECT info box</a>
+<ul>
+<li>
+<a href="#automatic-analysis%0D">Automatic analysis</a>
+</li>
+<li>
+<a href="#analysis-via-cron%0D">Analysis via Cron</a>
+</ul>
+</li>
+<li>
+<a href="#manual-address-analysis%0D">Manual address analysis</a>
+</ul>
+</li>
+<li>
+<a href="#data-protection-%2F-gdpr%0D">Data Protection / GDPR</a>
+</li>
+<li>
+<a href="#troubleshooting%0D">Troubleshooting</a>
+</li>
+<li>
+<a href="#technical-support%0D">Technical Support</a>
+</li>
+</ul>
+</div>
 
+<span class="toc-anchor anchor-level-2" id="hints-for-using-the-module%0D"></span>
 ## Hints for using the Module
 
+<span class="toc-anchor anchor-level-3" id="login-credentials%0D"></span>
 ### Login credentials
 
 The module communicates with the service *ADDRESSFACTORY DIRECT* by Deutsche Post Direkt. To use this service, login credentials are required. You must obtain valid credentials from Deutsche Post Direkt.
@@ -18,6 +77,7 @@ More Information: https://www.deutschepost.de/en/d/deutsche-post-direkt/addressf
 
 The module does not have a sandbox mode. Access data are required in any case.
 
+<span class="toc-anchor anchor-level-3" id="installation%0D"></span>
 ### Installation
 
 Install the module according to the instructions from the file *README.md* which you can find in the module package. It is very important to follow all steps exactly as shown there. Do not skip any steps.
@@ -29,10 +89,12 @@ You can find system requirements information in these files in the module packag
 
 If in doubt: the version information in the file *composer.json* supersedes any other information.
 
+<span class="toc-anchor anchor-level-3" id="uninstallation%0D"></span>
 ### Uninstallation
 
 To uninstall the module, follow the steps described in the file *README.md* which you can find in the module package.
 
+<span class="toc-anchor anchor-level-2" id="configuration%0D"></span>
 ## Configuration
 
 The configuration in the Shopware 6 admin panel can be found here:
@@ -43,6 +105,7 @@ Settings → System → Plugins → Deutsche Post Direkt Addressfactory → … 
 
 In this configuration section, the following settings can be made:
 
+<span class="toc-anchor anchor-level-3" id="addressfactory-credentials%0D"></span>
 ### ADDRESSFACTORY Credentials
 
 - *Api User*: Enter the user name which you received from Deutsche Post Direkt, see [Login Credentials](#login_credentials).
@@ -51,6 +114,7 @@ In this configuration section, the following settings can be made:
 - *Client ID*: If you want to assign the API requests of this module to a specific client, enter the username of the client here.
 - *Test API Access*: Do a test API request with the currently input credentials to check their validity.
 
+<span class="toc-anchor anchor-level-3" id="automatic-analysis-settings%0D"></span>
 ### Automatic Analysis Settings
 
 - *New Orders*: Decide whether the order address analysis should only be performed manually, automatically via Cron or automatically on order placement. It will always be possible to perform analyses manually as well.
@@ -60,6 +124,7 @@ In this configuration section, the following settings can be made:
 - *Auto-Cancel Undeliverable Orders*: If activated, undeliverable orders are automatically cancelled after the address analysis.
 - *Automatically Update Shipping Address*: If activated, the order shipping address is automatically corrected after the address analysis (if available).
 
+<span class="toc-anchor anchor-level-2" id="module-usage%0D"></span>
 ## Module usage
 
 The module provides a separate column *Deliverability Status* in the Orders Overview in the admin panel.
@@ -75,6 +140,7 @@ The possible entries are:
 - Address corrected
 - Analysis failed
 
+<span class="toc-anchor anchor-level-3" id="the-addressfactory-direct-info-box%0D"></span>
 ### The ADDRESSFACTORY DIRECT info box
 
 The *ADDRESSFACTORY DIRECT* info box is the central point for the functions of the *Addressfactory* module for individual orders. Navigate to the order details page to find the info box. 
@@ -100,6 +166,7 @@ If available, a preview of the shipping address corrected by *ADDRESSFACTORY* is
 
 The info box also contains further actions. Here you can quickly cancel the order.
 
+<span class="toc-anchor anchor-level-4" id="automatic-analysis%0D"></span>
 #### Automatic analysis
 
 The address analysis is automatically performed on order placement. If you have activated all options in the [Configuration](#addressfactory_direct_settings):
@@ -109,11 +176,13 @@ The address analysis is automatically performed on order placement. If you have 
 
 If you have not activated automatic correction or cancelling, you can do this [manually](#manual_address_analysis).
 
+<span class="toc-anchor anchor-level-4" id="analysis-via-cron%0D"></span>
 #### Analysis via Cron
 
 You can have the shipping addresses of all new incoming orders automatically analyzed and updated every 5 minutes according to the [configuration](#addressfactory_direct_settings).
 It is recommended to keep an eye on the Shipping Address Check Status to avoid an accumulation of failed analyses.
 
+<span class="toc-anchor anchor-level-3" id="manual-address-analysis%0D"></span>
 ### Manual address analysis
 
 
@@ -134,6 +203,7 @@ The result of the *ADDRESSFACTORY* analysis is then displayed in the info box. Y
 
 You can also use the Orders Overview quick action to to analyze an order.
 
+<span class="toc-anchor anchor-level-2" id="data-protection-%2F-gdpr%0D"></span>
 ## Data Protection / GDPR
 
 The module transmits personal customer data to the Deutsche Post Direkt *ADDRESSFACTORY DIRECT* web service to perform the address analysis.
@@ -142,12 +212,14 @@ The transmitted data is the shipping address including first name, last name, st
 
 Deutsche Post Direkt provides the services of the ADDRESSFACTORY product family as a processor in accordance with Art. 28 GDPR. For this purpose, Deutsche Post Direkt will conclude a separate Agreement on Commissioned Data Processing pursuant to Article 28 GDPR.
 
+<span class="toc-anchor anchor-level-2" id="troubleshooting%0D"></span>
 ## Troubleshooting
 
 The *Deliverability Status* column in the Ordes Overview and the *Adressfactory Direct* info box on the order details page indicate if an address analysis has failed.
 
 You can find the cause of the error in the Shopware log directory in the log file (`var/log/postdirekt_addressfactory.log`).
 
+<span class="toc-anchor anchor-level-2" id="technical-support%0D"></span>
 ## Technical Support
 
 If you have questions or encounter problems, please take a look at the Support Portal (FAQ) first:
